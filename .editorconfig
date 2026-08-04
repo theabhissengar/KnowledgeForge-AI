@@ -1,0 +1,20 @@
+# EditorConfig — baseline formatting for all editors in this repo.
+# Prettier still owns final JS/TS/JSON/MD style; this covers plain text and non-Prettier files.
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+indent_style = space
+indent_size = 2
+trim_trailing_whitespace = true
+
+# Markdown: keep trailing spaces (used for hard line breaks).
+[*.md]
+trim_trailing_whitespace = false
+
+# Windows scripts may need CRLF when present later.
+[*.{cmd,bat}]
+end_of_line = crlf
