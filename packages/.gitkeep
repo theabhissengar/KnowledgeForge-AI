@@ -1,0 +1,2 @@
+# Reserved for shared libraries (db, contracts, env, logger, configs).
+# Foundation A intentionally leaves this directory empty.

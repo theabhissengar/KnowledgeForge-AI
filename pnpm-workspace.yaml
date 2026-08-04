@@ -1,0 +1,6 @@
+# pnpm workspace definition for KnowledgeForge AI.
+# Packages under these globs are linked into a single monorepo workspace.
+# Foundation A: globs only — no apps or packages are scaffolded yet.
+packages:
+  - "apps/*"
+  - "packages/*"
