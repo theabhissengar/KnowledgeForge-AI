@@ -1,6 +1,15 @@
-# pnpm workspace definition for KnowledgeForge AI.
-# Packages under these globs are linked into a single monorepo workspace.
-# Foundation A: globs only — no apps or packages are scaffolded yet.
+# KnowledgeForge AI pnpm workspace
 packages:
-  - "apps/*"
-  - "packages/*"
+  - 'apps/*'
+  - 'packages/*'
+
+# Install missing peer dependencies automatically.
+autoInstallPeers: true
+
+# Strict dependency layout (pnpm default). Do not enable shamefullyHoist unless required.
+nodeLinker: isolated
+
+# Allow native/postinstall scripts required by Next.js and ESLint tooling.
+allowBuilds:
+  sharp: true
+  unrs-resolver: true

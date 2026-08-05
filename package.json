@@ -2,7 +2,7 @@
   "name": "knowledgeforge-ai",
   "version": "0.0.0",
   "private": true,
-  "description": "KnowledgeForge AI — pnpm + Turborepo monorepo foundation",
+  "description": "KnowledgeForge AI — pnpm + Turborepo monorepo",
   "packageManager": "pnpm@11.20.0",
   "engines": {
     "node": ">=24"
