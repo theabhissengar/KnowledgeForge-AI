@@ -4,7 +4,7 @@ node_modules/
 # Turborepo
 .turbo/
 
-# Build outputs (reserved for future apps/packages)
+# Build outputs
 dist/
 build/
 .next/
@@ -24,7 +24,7 @@ pnpm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Test / coverage (reserved)
+# Test / coverage
 coverage/
 .nyc_output/
 
